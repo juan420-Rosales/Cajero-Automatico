@@ -1,0 +1,14 @@
+{
+  "user1": {
+    "pin": "1234",
+    "saldo": 5000,
+    "nombre": "Juan Diego",
+    "transacciones": []
+  },
+  "user2": {
+    "pin": "5678",
+    "saldo": 3500,
+    "nombre": "Mar\u00eda L\u00f3pez",
+    "transacciones": []
+  }
+}
